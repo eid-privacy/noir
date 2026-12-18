@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository has been archived. It is read-only and no longer maintained.
+
 <div align="center">
   <picture>
     <img src="./noir-logo.png" alt="The Noir Programming Language" width="35%">
